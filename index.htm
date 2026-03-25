@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Aplicação Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #1e293b;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        button {
+            background-color: #ef4444;
+            border: none;
+            padding: 10px 20px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #dc2626;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 10px;
+            background-color: #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Aplicação Web do Bruno</h1>
+    </header>
+
+    <div class="container">
+        <h2>Web Hosting</h2>
+        <p>Esta aplicação foi publicada utilizando um serviço de web hosting.</p>
+
+        <button onclick="mostrarMensagem()">Clica aqui</button>
+
+        <p id="mensagem"></p>
+    </div>
+
+    <footer>
+        <p>Projeto UFCD 10792</p>
+    </footer>
+
+    <script>
+        function mostrarMensagem() {
+            document.getElementById("mensagem").innerText = "Aplicação a funcionar corretamente 🚀";
+        }
+    </script>
+
+</body>
+</html>
